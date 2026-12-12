@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>IT Command Center · Gestión de Incidencias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-box">IT</div>
+        <div>
+          <h1>IT Command Center</h1>
+          <span>Mesa de Ayuda &amp; Control Operativo Compartido</span>
+        </div>
+      </div>
+      <div class="live-pill" id="status"><i class="dot"></i><span>Cargando…</span></div>
+      <nav class="nav-tabs" role="tablist" aria-label="Secciones principales">
+        <button type="button" class="tab" role="tab" data-v="panel" aria-selected="true">Panel Analítico</button>
+        <button type="button" class="tab" role="tab" data-v="registro" aria-selected="false">Tickets (206)</button>
+        <button type="button" class="tab" role="tab" data-v="ajustes" aria-selected="false">Equipo y Catálogos</button>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="btn" id="btn-sync" title="Actualizar datos ahora">↻ Sincronizar</button>
+        <button type="button" class="btn" id="btn-share" title="Copiar enlace para compartir con el equipo">🔗 Compartir</button>
+        <button type="button" class="btn" id="btn-theme" title="Cambiar tema claro/oscuro">☀️</button>
+      </div>
+    </header>
+
+    <div id="banner"></div>
+    <main id="main"></main>
+  </div>
+  <div id="modalHost"></div>
+
+  <script>
+    window.__firebase_db_url = "https://incidencias-a0120-default-rtdb.firebaseio.com";
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
